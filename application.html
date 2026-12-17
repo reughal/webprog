@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildPro — Оставить заявку</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">Build<span>Pro</span></div>
+
+            <nav class="navigation">
+                <a href="index.php">Главная</a>
+                <a href="index.php#services">Услуги</a>
+                <a href="index.php#about">О компании</a>
+                <a href="application.html">Оставить заявку</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="application-section">
+        <div class="application-container">
+
+            <h1>Оставить заявку</h1>
+            <p>Заполните форму, и мы свяжемся с вами.</p>
+
+            <form action="#" method="post">
+
+                <label for="name">Ваше имя</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Введите ваше имя"
+                    required
+                >
+
+                <label for="phone">Номер телефона</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+7 (___) ___-__-__"
+                    required
+                >
+
+                <label for="email">Электронная почта</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@mail.ru"
+                >
+
+                <label for="service">Выберите услугу</label>
+                <select id="service" name="service" required>
+                    <option value="">Выберите услугу</option>
+                    <option value="construction">Строительство домов</option>
+                    <option value="renovation">Ремонт помещений</option>
+                    <option value="masonry">Кладочные работы</option>
+                    <option value="roofing">Кровельные работы</option>
+                    <option value="electrical">Электромонтажные работы</option>
+                    <option value="plumbing">Сантехнические работы</option>
+                </select>
+
+                <label for="message">Дополнительная информация</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Опишите вашу задачу..."
+                ></textarea>
+
+                <button type="submit" class="button form-button">
+                    Отправить заявку
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-link">← Вернуться на главную</a>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>BuildPro</h3>
+            <p>Строительство и ремонт — наша специализация.</p>
+            <p>© 2026 BuildPro</p>
+        </div>
+    </footer>
+
+</body>
+</html>
